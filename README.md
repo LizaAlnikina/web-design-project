@@ -8,3 +8,6 @@ Arcane: Digital Artbook & Archives - интерактивный цифровой
 **Год:** 2026
 
 ## Ссылки
+**[Опубликованный сайт]()**
+
+**[Дизайн-макет в Figma](https://www.figma.com/design/CeYu86QK9XY0Ls8xKE9P6w/maket?node-id=0-1&t=Qf1PN8zpKY6fAdn1-1)**
