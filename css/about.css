@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #ffffff;
+    background: linear-gradient(180deg, #40315A 40%, #7F5FB5 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-custom {
+    background-color: rgba(231, 158, 171, 0.35);
+    height: 81px;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+}
+
+.header-custom .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+.header-custom nav {
+    display: flex;
+    gap: 40px;
+}
+
+.header-custom .logo, 
+.header-custom .nav-link-custom {
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+}
+
+.logo {
+    font-weight: 700;
+    color: #121216;
+}
+
+.nav-link-custom {
+    color: #121216;
+    text-decoration: none;
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.nav-link-custom:hover {
+    color: #ffffff;
+}
+
+.nav-link-custom:active {
+    color: #ffffff;
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.9), 0 0 24px rgba(127, 95, 181, 0.95);
+}
+
+.section-title {
+    font-size: 32px;
+    color: #121216;
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.section-desc {
+    font-size: 16px;
+    color: #ae6c9f;
+    margin-bottom: 24px;
+}
+
+.pink-box {
+    background-color: #CD8AB7;
+    color: #121216;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.custom-accordion .accordion-item {
+    background-color: #CD8AB7;
+    border: none;
+    border-radius: 20px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.custom-accordion .accordion-button {
+    background-color: #CD8AB7;
+    color: #121216;
+    font-weight: 700;
+    box-shadow: none;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: #c47da9;
+    color: #121216;
+}
+
+.custom-accordion .accordion-button::after {
+    filter: brightness(0);
+}
+
+.custom-accordion .accordion-body {
+    background-color: #CD8AB7;
+    color: #121216;
+    font-size: 15px;
+    padding-top: 0;
+}
+
+.footer-custom {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 20px 0;
+    margin-top: auto;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+}
