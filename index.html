@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortiche Artbook</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">FORTICHE ARTBOOK</div>
+            <nav class="nav">
+                <a href="#popular" class="nav-link">Популярные подборки</a>
+                <a href="#categories" class="nav-link">Категории</a>
+                <a href="catalog.html" class="nav-link">Галерея</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-gif-box">
+                <input type="checkbox" id="toggle-gif" class="gif-toggle">
+                <label for="toggle-gif" class="gif-label">
+                    <img src="images/jinx-peek-arcane.gif" class="gif-media">
+                </label>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1>Откройте мир Fortiche</h1>
+                    <p>Артбук по визуальному стилю</p>
+                    <a href="catalog.html" class="artpack-btn" aria-label="Создать артпак">
+                        <img src="images/btn-normal.svg" alt="Создать артпак" class="btn-normal">
+                        <img src="images/btn-hover.svg" alt="" class="btn-hover">
+                        <img src="images/btn-active.svg" alt="" class="btn-active">
+                    </a>
+                </div>
+
+
+            </div>
+        </section>
+        <section class="collections" id="popular">
+
+            <div class="container">
+                <h2>Популярные подборки</h2>
+
+                <div class="collections-grid">
+                    <a href="#" class="collection-card">
+                        <span class="collection-thumb">
+                            <img src="images/p.jpg" alt="Персонажи">
+                        </span>
+                        <span class="collection-title">Персонажи</span>
+                    </a>
+
+                    <a href="#" class="collection-card">
+                        <span class="collection-thumb">
+                            <img src="images/pp.jpg" alt="Локации">
+                        </span>
+                        <span class="collection-title">Локации</span>
+                    </a>
+                </div>
+
+            </div>
+            </section>
+        <section class="categories" id="categories">
+            <div class="container">
+                <h2 class="categories-title">Категории</h2>
+
+                <div class="categories-row">
+                    <a href="#" class="category-btn">
+                        <span class="category-btn-stack">
+                            <img src="images/palitr-normal.svg" alt="Палитры" class="btn-img-normal">
+                            <img src="images/palitr-hover.svg" alt="" aria-hidden="true" class="btn-img-hover">
+                        </span>
+                    </a>
+
+                    <a href="#" class="category-btn">
+                        <span class="category-btn-stack">
+                            <img src="images/sc-normal.svg" alt="Сцены" class="btn-img-normal">
+                            <img src="images/sc-hover.svg" alt="" aria-hidden="true" class="btn-img-hover">
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <a href="about.html" class="footer-link">О проекте</a>
+        </div>
+    </footer>
+</body>
+
+</html>
